@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>UniChat – All Messaging Apps</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>UniChat</h1>
+    <p>All Messaging Apps in One Place</p>
+  </header>
+
+  <div class="container">
+    <button onclick="openApp('https://web.whatsapp.com')">WhatsApp</button>
+    <button onclick="openApp('https://web.telegram.org')">Telegram</button>
+    <button onclick="openApp('https://www.instagram.com/direct')">Instagram</button>
+    <button onclick="openApp('https://www.messenger.com')">Messenger</button>
+    <button onclick="openApp('https://mail.google.com')">Gmail</button>
+  </div>
+
+  <div class="frame-container">
+    <iframe id="appFrame"></iframe>
+  </div>
+
+  <footer>
+    <p>
+      UniChat is not affiliated with WhatsApp, Meta, Google, or Telegram.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
